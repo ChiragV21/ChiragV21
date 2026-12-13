@@ -15,6 +15,8 @@ I build backend systems for billing, identity, and data workflows, along with re
 
 - [Async job processing](https://github.com/ChiragV21/backend-hiring/tree/Chirag_Varshney) · Django REST endpoints, a Redis broker, and a Celery worker that tracks job execution.
 
+- [Prep Desk](https://github.com/ChiragV21/prep-desk) · Interview practice workspace with Markdown answers, browser storage, optional Google Sheets sync, and JSON backups.
+
 ## Connect with me
 
 [LinkedIn](https://www.linkedin.com/in/chirag-varshney-072792201/)
